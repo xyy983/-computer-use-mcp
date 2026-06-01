@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "computer-use": {
+      "command": "python",
+      "args": ["computer-use-mcp/server.py"],
+      "env": {
+        "VISION_API_KEY": "sk-xxx",
+        "VISION_BASE_URL": "https://api.siliconflow.cn/v1",
+        "VISION_MODEL": "Qwen/Qwen3-VL-30B-A3B-Instruct"
+      }
+    }
+  }
+}
